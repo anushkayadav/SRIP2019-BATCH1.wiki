@@ -9,6 +9,6 @@
 
 **Issues/ Challenges**: -
 
-**Targets Achieved**: Completed the Simulator. Added Documentation, quiz and test cases.
+**Targets Achieved**:  Added Documentation, quiz and test cases of project 1 and started project 2 of Digital logic lab.
 
 **Technical Learnings** : Learnt to work with JavaScript, JQuery, bootstrap . 
